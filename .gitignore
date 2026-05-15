@@ -1,0 +1,114 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.o
+*.a
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+*.bin
+*.h5
+*.pkl
+*.pickle
+*.weights
+*.model
+*.npy
+*.npz
+*.caffemodel
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+*.webp
+
+# 3D model files
+*.ply
+*.obj
+*.stl
+
+# Data files
+*.csv
+*.parquet
+*.feather
+
+# Build directories
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git submodules / nested .git
+**/.git/
+
+# Large asset / data directories
+Data_process/3d_split/model/
+Data_process/3d_split/gaussian-splatting/
+Data_process/3d_split/tandt_db/
+Data_process/3d_split/output_test/
+Data_process/images.zip
+Data_process/save_audio/
+Data_process/a6000/
+Data_process/color_transfer/
+Data_process/dataPipeline/
+Data_process/data_audio_train/
+pipeline/ckps/
+pipeline/pipeline_for_i2i_person/util/*.ckpt
+pipeline/pipeline_for_i2i_person/util/*.pth
+pipeline/pipeline_for_i2i_person/util/*.pt
+
+# Data files
+*.jsonl
+*.json
+
+# Misc large
+*.prototxt
+*.sh~
+=4.21.0
+.windsurf/
+.windsurfrules
+
+# Logs
+*.log
+logs/
